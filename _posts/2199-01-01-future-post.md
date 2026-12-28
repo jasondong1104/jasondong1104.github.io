@@ -1,7 +1,7 @@
 ---
 title: 'Future Blog Post'
-date: 2199-01-01
-permalink: /posts/2199/01/blog-post-4/
+date: 3025-01-01
+permalink: /posts/3025/01/future-post/
 tags:
   - cool posts
   - category1
